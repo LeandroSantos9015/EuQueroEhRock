@@ -1,0 +1,150 @@
+.contato-page {
+  padding-top: 90px;
+  min-height: 100vh;
+  padding-bottom: 4rem;
+}
+
+.page-header {
+  padding: 3rem 0 2rem;
+  text-align: center;
+}
+
+.contato-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.contato-info h2 {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--cor-primaria);
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.contato-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.contato-item:last-child {
+  border-bottom: none;
+}
+
+.contato-icon {
+  width: 44px;
+  height: 44px;
+  background: rgba(230, 57, 70, 0.1);
+  border: 1px solid rgba(230, 57, 70, 0.3);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cor-primaria);
+  min-width: 44px;
+}
+
+.contato-label {
+  display: block;
+  font-size: 0.8rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.25rem;
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 600;
+}
+
+.contato-valor {
+  font-size: 1rem;
+  color: #ddd;
+  transition: color 0.2s;
+}
+
+a.contato-valor:hover {
+  color: var(--cor-primaria);
+}
+
+/* WhatsApp card */
+.contato-whatsapp {
+  position: sticky;
+  top: 90px;
+}
+
+.whatsapp-card {
+  background: var(--cor-cinza);
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  border: 1px solid #2a2a2a;
+}
+
+.whatsapp-icon {
+  color: #25D366;
+  margin: 0 auto 1.25rem;
+  display: flex;
+  justify-content: center;
+}
+
+.whatsapp-card h3 {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 0.75rem;
+}
+
+.whatsapp-card p {
+  color: #888;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.btn-whatsapp {
+  background: #25D366;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.9rem 2rem;
+  border-radius: 6px;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 100%;
+  justify-content: center;
+}
+
+.btn-whatsapp:hover {
+  background: #1dbb57;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(37, 211, 102, 0.3);
+}
+
+.sem-whatsapp {
+  color: #555;
+  font-size: 0.9rem;
+  margin-top: 0;
+}
+
+@media (max-width: 768px) {
+  .contato-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contato-whatsapp {
+    position: static;
+  }
+}

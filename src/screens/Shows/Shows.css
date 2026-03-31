@@ -1,0 +1,166 @@
+.shows-page {
+  padding-top: 90px;
+  min-height: 100vh;
+  padding-bottom: 4rem;
+}
+
+.page-header {
+  padding: 3rem 0 2rem;
+  text-align: center;
+}
+
+.shows-section {
+  margin-bottom: 3rem;
+}
+
+.shows-section-title {
+  margin-bottom: 1.5rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.badge-red {
+  background: rgba(230, 57, 70, 0.15);
+  color: var(--cor-primaria);
+  border: 1px solid rgba(230, 57, 70, 0.3);
+}
+
+.badge-gray {
+  background: rgba(255,255,255,0.05);
+  color: #888;
+  border: 1px solid #333;
+}
+
+.shows-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.show-card {
+  display: grid;
+  grid-template-columns: 80px 1fr auto;
+  gap: 1.5rem;
+  align-items: center;
+  background: var(--cor-cinza);
+  border-radius: 8px;
+  padding: 1.5rem;
+  border-left: 4px solid transparent;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.show-futuro {
+  border-left-color: var(--cor-primaria);
+}
+
+.show-passado {
+  border-left-color: #333;
+  opacity: 0.7;
+}
+
+.show-card:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+}
+
+.show-data {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: rgba(230, 57, 70, 0.1);
+  border-radius: 6px;
+  padding: 0.75rem 0.5rem;
+  min-width: 70px;
+}
+
+.show-passado .show-data {
+  background: rgba(255,255,255,0.05);
+}
+
+.show-dia {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--cor-primaria);
+  line-height: 1;
+}
+
+.show-passado .show-dia {
+  color: #888;
+}
+
+.show-mes {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.show-info h3 {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 0.4rem;
+}
+
+.show-local {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: #aaa;
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.show-dia-semana {
+  font-size: 0.85rem;
+  color: #777;
+  text-transform: capitalize;
+}
+
+.show-horario {
+  font-size: 0.9rem;
+  color: var(--cor-primaria);
+  margin-top: 0.25rem;
+}
+
+.show-descricao {
+  font-size: 0.9rem;
+  color: #888;
+  margin-top: 0.5rem;
+  line-height: 1.5;
+}
+
+.show-btn {
+  white-space: nowrap;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .show-card {
+    grid-template-columns: 70px 1fr;
+  }
+
+  .show-acoes {
+    grid-column: 1 / -1;
+  }
+
+  .show-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "nomeBanda": "Eu Quero é Rock",
+  "descricao": "A melhor banda cover de rock nacional",
+  "telefone": "+55 (43) 99961-9015",
+  "whatsapp": "5543999619015",
+  "instagram": "https://www.instagram.com/euqueroerockassai",
+  "facebook": "",
+  "youtube": "",
+  "email": "leandrosantos_11@hotmail.com",
+  "cidade": "Assaí, PR",
+  "integrantes": [
+    {
+      "nome": "Leandro Gago",
+      "instrumento": "Guitarra / Violão",
+      "foto": ""
+    },
+    {
+      "nome": "Julio César",
+      "instrumento": "Baixo",
+      "foto": ""
+    },
+    {
+      "nome": "Henrique Gaspar",
+      "instrumento": "Bateria / Vocais",
+      "foto": ""
+    },
+    {
+      "nome": "Jhonny Brown",
+      "instrumento": "Vocal",
+      "foto": ""
+    }
+  ],
+  "corPrimaria": "#e63946",
+  "corSecundaria": "#1d3557",
+  "corFundo": "#0a0a0a",
+  "corTexto": "#f1faee"
+}
